@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Link } from "@tanstack/react-router";
 
-const OPERA = "https://opera.cyber-athens.ca";
+const ENTER = "https://ladybambi.ca/facility";
 const WHISPER = "We can play a beautiful game";
 const WHISPER_MS = 1600;
 
@@ -26,13 +26,13 @@ function nextDelay() {
 function depart() {
   try {
     if (window.top && window.top !== window) {
-      window.top.location.assign(OPERA);
+      window.top.location.assign(ENTER);
       return;
     }
   } catch {
     /* framed */
   }
-  window.location.assign(OPERA);
+  window.location.assign(ENTER);
 }
 
 function signalFor(pct: number) {
@@ -138,12 +138,12 @@ function DoorPair() {
       <div className="door-row">
         <a
           className={phase === "glitch" ? "enter-gate is-glitch" : "enter-gate"}
-          href={OPERA}
-          aria-label={booting ? `Entering opera, ${pct} percent` : "Enter Opera"}
+          href={ENTER}
+          aria-label={booting ? `Entering, ${pct} percent` : "Enter"}
           aria-busy={booting}
           onClick={begin}
         >
-          <span className="door-label">Enter Opera</span>
+          <span className="door-label">Enter</span>
         </a>
         <Link to="/menu" className="enter-gate enter-menu">
           <span className="door-label">Enter Menu</span>
