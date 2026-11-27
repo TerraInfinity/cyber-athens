@@ -6,7 +6,7 @@ import { t as MediaEmpireGate } from "./media-empire-gate-DNo6P17z.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/routes-DJ8CWPbU.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var OPERA = "https://opera.cyber-athens.ca";
+var OPERA = "https://ladybambi.ca/facility";
 var WHISPER = "We can play a beautiful game";
 var WHISPER_MS = 1600;
 var BOOT = [
@@ -121,12 +121,12 @@ function DoorPair() {
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 				className: phase === "glitch" ? "enter-gate is-glitch" : "enter-gate",
 				href: OPERA,
-				"aria-label": booting ? `Entering opera, ${pct} percent` : "Enter Opera",
+				"aria-label": booting ? `Entering, ${pct} percent` : "Enter",
 				"aria-busy": booting,
 				onClick: begin,
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 					className: "door-label",
-					children: "Enter Opera"
+					children: "Enter"
 				})
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
 				to: "/menu",
