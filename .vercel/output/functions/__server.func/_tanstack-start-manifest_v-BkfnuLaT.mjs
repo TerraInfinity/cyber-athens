@@ -14,36 +14,36 @@ var tsrStartManifest = () => ({ routes: {
 			"/api/sso/profile",
 			"/api/sso/session"
 		],
-		preloads: ["/assets/index-C7E84KHE.js"],
+		preloads: ["/assets/index-Enter2.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-C7E84KHE.js"
+			src: "/assets/index-Enter2.js"
 		} }]
 	},
 	"/": {
 		filePath: "/tmp/cyber-athens/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-BEVvG4E3.js",
-			"/assets/idoru-room-lbEvaDdD.js",
-			"/assets/media-empire-gate-weYq9mXJ.js"
+			"/assets/routes-Enter2.js",
+			"/assets/idoru-room-Enter2.js",
+			"/assets/media-empire-gate-Enter2.js"
 		]
 	},
 	"/idoru": {
 		filePath: "/tmp/cyber-athens/src/routes/idoru.tsx",
 		children: void 0,
-		preloads: ["/assets/idoru-ZYF1jFN9.js", "/assets/idoru-room-lbEvaDdD.js"]
+		preloads: ["/assets/idoru-Enter2.js", "/assets/idoru-room-Enter2.js"]
 	},
 	"/media-empire": {
 		filePath: "/tmp/cyber-athens/src/routes/media-empire.tsx",
 		children: void 0,
-		preloads: ["/assets/media-empire-D6nC1zFv.js", "/assets/media-empire-gate-weYq9mXJ.js"]
+		preloads: ["/assets/media-empire-Enter2.js", "/assets/media-empire-gate-Enter2.js"]
 	},
 	"/menu": {
 		filePath: "/tmp/cyber-athens/src/routes/menu.tsx",
 		children: void 0,
-		preloads: ["/assets/menu-D2t5bURJ.js"]
+		preloads: ["/assets/menu-Enter2.js"]
 	}
 } });
 //#endregion
